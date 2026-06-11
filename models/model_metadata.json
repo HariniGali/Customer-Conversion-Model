@@ -1,0 +1,77 @@
+{
+  "model": "XGBoost (tuned)",
+  "customer_features": [
+    "Age",
+    "Gender",
+    "Income",
+    "CampaignChannel",
+    "CampaignType",
+    "WebsiteVisits",
+    "PagesPerVisit",
+    "TimeOnSite",
+    "SocialShares",
+    "EmailOpens",
+    "EmailClicks",
+    "PreviousPurchases",
+    "LoyaltyPoints"
+  ],
+  "cat_cols": [
+    "Gender",
+    "CampaignChannel",
+    "CampaignType"
+  ],
+  "num_cols": [
+    "Age",
+    "Income",
+    "WebsiteVisits",
+    "PagesPerVisit",
+    "TimeOnSite",
+    "SocialShares",
+    "EmailOpens",
+    "EmailClicks",
+    "PreviousPurchases",
+    "LoyaltyPoints"
+  ],
+  "processed_features": [
+    "Gender_Male",
+    "CampaignChannel_PPC",
+    "CampaignChannel_Referral",
+    "CampaignChannel_SEO",
+    "CampaignChannel_Social Media",
+    "CampaignType_Consideration",
+    "CampaignType_Conversion",
+    "CampaignType_Retention",
+    "Age",
+    "Income",
+    "WebsiteVisits",
+    "PagesPerVisit",
+    "TimeOnSite",
+    "SocialShares",
+    "EmailOpens",
+    "EmailClicks",
+    "PreviousPurchases",
+    "LoyaltyPoints"
+  ],
+  "target": "Conversion",
+  "dropped_features": [
+    "CustomerID",
+    "AdSpend",
+    "ClickThroughRate",
+    "ConversionRate",
+    "AdvertisingPlatform",
+    "AdvertisingTool"
+  ],
+  "encoding": "OneHotEncoder (drop=first) + StandardScaler",
+  "test_roc_auc": 0.7353111191038948,
+  "test_f1": 0.9280806229958772,
+  "test_avg_prec": 0.9388097356560772,
+  "best_threshold": 0.30100502512562816,
+  "best_params": {
+    "subsample": 0.7,
+    "n_estimators": 400,
+    "min_child_weight": 1,
+    "max_depth": 6,
+    "learning_rate": 0.08,
+    "colsample_bytree": 0.8
+  }
+}
